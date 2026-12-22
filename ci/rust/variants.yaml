@@ -7,3 +7,9 @@ variants:
       BASE_IMAGE: "rust:1.90.0-slim"
       CARGO_AUDIT_VERSION: "0.22.0"
       RUST_VERSION: "1.90.0"
+
+  - tag: "1.100.1"
+    build_args:
+      BASE_IMAGE: "rust:1.100.1-slim"
+      CARGO_AUDIT_VERSION: "0.23.0"
+      RUST_VERSION: "1.100.1"
